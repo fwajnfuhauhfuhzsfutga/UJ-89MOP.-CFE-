@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Skye clnx — Заявки и Тикеты</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">SC</div>
+        <div>
+          <div class="brand-title">Skye clnx</div>
+          <div id="user-subtitle" class="brand-sub">Загрузка...</div>
+        </div>
+      </div>
+      <span id="role-badge" class="badge badge-user">USER</span>
+    </header>
+
+    <nav id="main-tabs" class="tabs">
+      <button class="tab active" data-tab="apply">Подать заявку</button>
+      <button class="tab" data-tab="tickets">Тикеты</button>
+      <button class="tab hidden" data-tab="admin" id="admin-tab-btn">Админка</button>
+    </nav>
+
+    <main id="view-root" class="view-root">
+      <div class="card center-muted">Подключение к Telegram Mini App...</div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

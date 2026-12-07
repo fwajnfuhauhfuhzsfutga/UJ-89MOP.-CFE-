@@ -1,0 +1,20 @@
+{
+  "name": "skye-clnx-tgbot",
+  "version": "1.0.0",
+  "description": "Telegram Bot & Mini App for Skye clnx clan/media applications, AI auto-review, and support tickets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/smoke.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "grammy": "^1.35.0",
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
