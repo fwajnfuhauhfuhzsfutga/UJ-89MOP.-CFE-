@@ -1,3 +1,12 @@
+---
+title: Skye clnx
+emoji: 🚀
+colorFrom: indigo
+colorTo: purple
+sdk: docker
+app_port: 7860
+---
+
 # Skye clnx — Telegram Bot & Mini App
 
 Telegram-бот и Mini App (на чистом JavaScript: Node.js + Express + Vanilla JS) для приёма заявок в **Skye clnx** (в клан, на Media и любые кастомные направления), с AI-проверкой, двухуровневой админкой и системой тикетов.
